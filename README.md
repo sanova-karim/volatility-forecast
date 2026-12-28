@@ -3,6 +3,8 @@ Python program that tests whether this month's volatility helps forecast next mo
 
 ![SPY volatility forecast](SPY_vol_forecast.png)
 
+The baseline line is last month's value, so it looks like the actual line delayed by one month. The regression reacts less strongly to spikes, which is why its error is lower even though its line looks flatter.
+
 ## The question
 
 Volatility measures how much a price bounces around. Traders and risk managers use it to size positions and judge risk. Volatility also tends to move back toward a long-run level: unusually wild months are usually followed by calmer ones, and unusually calm months by busier ones. This project asks whether a regression can use that pattern to forecast better than the obvious shortcut.
